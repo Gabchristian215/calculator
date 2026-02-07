@@ -4,7 +4,9 @@ int main() {
    int num1, num2, sum; // Declare three integer variables
    char operation; // Declare a character variable to store the operation
    bool validInput = false;
-
+   char choices;
+ 
+do{
 std::cout << "welcome to Gabriel calculator: \n";
 std::cout << "**************************\n";
 std::cout << "***********************\n";
@@ -45,24 +47,29 @@ do{
    switch(operation){
    case '+':
     sum = num1 + num2; // performs addition and stores the result in sum
-   std::cout << "The sum is : " << sum;
+   std::cout << "The sum is :  \n" << sum;
    break;
    case '-':
     sum = num1 - num2; // performs subtraction and stores the result in sum
-   std::cout << "The sum is : " << sum;
+   std::cout << "The sum is :  \n" << sum;
    break;
    case '*':
     sum = num1 * num2; // performs multiplication and stores the result in sum
-   std::cout << "The sum is : " << sum;
+   std::cout << "The sum is :  \n" << sum;
    break;
    case '/':
     sum = num1 / num2; // performs division and stores the result in sum
-   std::cout << "The sum is : " << sum;
+   std::cout << "The sum is :  \n" << sum; 
    break;
    default:
     std::cout << "Invalid operation!";
    
-   } 
+   }
+  std::cout << "Continue? Y/N";
+    std::cin >> choices;
+    
+} while(choices == 'y' || choices == 'Y');
+
 
     return 0;
 }
